@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">EmergencyStock</string>
+    <string name="dashboard_title">防災ストック</string>
+    <string name="inventory_title">備蓄一覧</string>
+    <string name="settings_title">備蓄目標設定</string>
+    <string name="add_item_title">備蓄品を登録</string>
+    <string name="edit_item_title">備蓄品を編集</string>
+</resources>

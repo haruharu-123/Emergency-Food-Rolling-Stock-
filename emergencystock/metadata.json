@@ -1,0 +1,6 @@
+{
+  "name": "EmergencyStock",
+  "description": "防災食品・ローリングストック管理アプリ。賞味期限アラート、必要備蓄計算、在庫CRUDを完備。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
